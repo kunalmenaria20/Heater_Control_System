@@ -54,7 +54,7 @@ Install them from Library Manager.
 ![Wokwi Circuit](Screenshots/heating.png)
 
 **TARGET REACHED**
-![Wokwi Circuit](Screenshots/targetreached.png)
+![Wokwi Circuit](Screenshots/targetReached.png)
 
 **OVERHEATING**
 ![Wokwi Circuit](Screenshots/overheat.png)
