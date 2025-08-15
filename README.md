@@ -45,18 +45,18 @@ Install them from Library Manager.
 
 ## Example Serial Output
 **CIRCUIT**
-![Wokwi Circuit](Screenshot/circuit.png)
+![Wokwi Circuit](Screenshots/circuit.png)
 
 **IDLE**
-![Wokwi Circuit](Screenshot/idle.png)
+![Wokwi Circuit](Screenshots/idle.png)
 
 **HEATING**
-![Wokwi Circuit](Screenshot/heating.png)
+![Wokwi Circuit](Screenshots/heating.png)
 
 **TARGET REACHED**
-![Wokwi Circuit](Screenshot/targetreached.png)
+![Wokwi Circuit](Screenshots/targetreached.png)
 
 **OVERHEATING**
-![Wokwi Circuit](Screenshot/overheating.png)
+![Wokwi Circuit](Screenshots/overheat.png)
 
 
